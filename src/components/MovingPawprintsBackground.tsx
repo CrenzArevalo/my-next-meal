@@ -1,0 +1,1 @@
+export { MovingPawprintsBackground } from './AppVisuals';

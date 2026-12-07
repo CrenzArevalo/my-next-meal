@@ -1,0 +1,1 @@
+export { MoodCatCompanion } from './AppVisuals';

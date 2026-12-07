@@ -1,0 +1,1 @@
+export { FastingProgressRing } from './AppVisuals';
